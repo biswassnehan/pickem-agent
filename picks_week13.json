@@ -1,0 +1,308 @@
+{
+  "week": 13,
+  "made_at": "2026-12-03T16:35:12.011109+00:00",
+  "model": "claude-sonnet-5-5",
+  "strategy": "blend",
+  "picks": [
+    {
+      "game_id": "401873096",
+      "matchup": "KC @ LAR",
+      "vegas_favorite": "KC",
+      "vegas_prob": 0.515,
+      "pick": "LAR",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.508,
+      "reason": "LAR has home field, two more days of rest, and four straight wins by double digits or close to it, while KC has several offensive line injuries (Trey Smith and Jaylon Moore out) and a better record that is only slightly ahead of LAR's.",
+      "override_factor": null,
+      "claude_pick": "LAR",
+      "claude_prob": 0.56,
+      "upset_call": true,
+      "guardrail_note": null,
+      "context_used": {
+        "LAR": {
+          "recent_games": [
+            "W 26-13 vs GB",
+            "W 34-6 @ ARI",
+            "W 20-13 @ WSH",
+            "W 24-9 vs LAC"
+          ],
+          "days_rest": 8,
+          "injuries": [
+            "Coleman Shelton (C) - Out"
+          ]
+        },
+        "KC": {
+          "recent_games": [
+            "L 13-10 @ BUF",
+            "W 34-7 vs ARI",
+            "W 35-13 @ ATL",
+            "W 35-12 vs NYJ"
+          ],
+          "days_rest": 6,
+          "injuries": [
+            "Jaylon Moore (OT) - Out",
+            "Joshua Ezeudu (G) - Questionable",
+            "Omarr Norman-Lott (DT) - Out",
+            "Peter Woods (DT) - Questionable",
+            "Trey Smith (G) - Out"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873098",
+      "matchup": "DET @ ATL",
+      "vegas_favorite": "DET",
+      "vegas_prob": 0.679,
+      "pick": "DET",
+      "method": "auto",
+      "confidence": 0.68,
+      "reason": "Heavy Vegas favorite (68%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873100",
+      "matchup": "JAX @ CHI",
+      "vegas_favorite": "CHI",
+      "vegas_prob": 0.587,
+      "pick": "CHI",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.591,
+      "reason": "Chicago has the better record (9-2 vs 8-3), home field, and extra rest (10 days vs 7), which outweigh the loss of TE Loveland, while Jacksonville's recent form is strong but includes a loss to the Giants.",
+      "override_factor": null,
+      "claude_pick": "CHI",
+      "claude_prob": 0.6,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "CHI": {
+          "recent_games": [
+            "W 39-35 @ DET",
+            "W 21-13 vs NO",
+            "W 27-24 vs TB",
+            "W 34-17 @ SEA"
+          ],
+          "days_rest": 10,
+          "injuries": [
+            "Colston Loveland (TE) - Out",
+            "Kyler Gordon (CB) - Questionable",
+            "Elijah Hicks (S) - Questionable"
+          ]
+        },
+        "JAX": {
+          "recent_games": [
+            "W 37-20 vs TEN",
+            "L 23-18 @ NYG",
+            "W 40-23 @ TEN",
+            "W 33-10 @ BAL"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Quintin Morris (TE) - Questionable",
+            "Jarrian Jones (CB) - Out",
+            "Kaevon Merriweather (S) - Questionable",
+            "Wyatt Milum (G) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873097",
+      "matchup": "CIN @ CLE",
+      "vegas_favorite": "CIN",
+      "vegas_prob": 0.749,
+      "pick": "CIN",
+      "method": "auto",
+      "confidence": 0.75,
+      "reason": "Heavy Vegas favorite (75%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873102",
+      "matchup": "WSH @ TEN",
+      "vegas_favorite": "WSH",
+      "vegas_prob": 0.648,
+      "pick": "WSH",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.67,
+      "reason": "Washington is 5-5-1 and has won three of its last four, including a road win at Arizona, while Tennessee is 1-10 with four straight losses in which it allowed 37, 51, 40 and 43 points, which outweighs the home-field edge.",
+      "override_factor": null,
+      "claude_pick": "WSH",
+      "claude_prob": 0.72,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "TEN": {
+          "recent_games": [
+            "L 37-20 @ JAX",
+            "L 51-30 @ DAL",
+            "L 40-23 vs JAX",
+            "L 43-36 OT @ CIN"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Carnell Tate (WR) - Questionable",
+            "Dan Moore Jr. (OT) - Questionable",
+            "Alontae Taylor (CB) - Questionable",
+            "John Franklin-Myers (DE) - Questionable"
+          ]
+        },
+        "WSH": {
+          "recent_games": [
+            "W 27-17 @ ARI",
+            "W 22-20 vs CIN",
+            "W 24-21 @ NYG",
+            "L 20-13 vs LAR"
+          ],
+          "days_rest": 6,
+          "injuries": [
+            "Austin Ekeler (RB) - Questionable",
+            "Luke McCaffrey (WR) - Questionable",
+            "Treylon Burks (WR) - Questionable",
+            "Andrew Wylie (G) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873099",
+      "matchup": "GB @ NO",
+      "vegas_favorite": "GB",
+      "vegas_prob": 0.706,
+      "pick": "GB",
+      "method": "auto",
+      "confidence": 0.71,
+      "reason": "Heavy Vegas favorite (71%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873095",
+      "matchup": "SF @ NYG",
+      "vegas_favorite": "SF",
+      "vegas_prob": 0.718,
+      "pick": "SF",
+      "method": "auto",
+      "confidence": 0.72,
+      "reason": "Heavy Vegas favorite (72%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873101",
+      "matchup": "LAC @ TB",
+      "vegas_favorite": "TB",
+      "vegas_prob": 0.726,
+      "pick": "TB",
+      "method": "auto",
+      "confidence": 0.73,
+      "reason": "Heavy Vegas favorite (73%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873103",
+      "matchup": "MIA @ DEN",
+      "vegas_favorite": "DEN",
+      "vegas_prob": 0.896,
+      "pick": "DEN",
+      "method": "auto",
+      "confidence": 0.9,
+      "reason": "Heavy Vegas favorite (90%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873104",
+      "matchup": "PHI @ ARI",
+      "vegas_favorite": "PHI",
+      "vegas_prob": 0.661,
+      "pick": "PHI",
+      "method": "auto",
+      "confidence": 0.66,
+      "reason": "Heavy Vegas favorite (66%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873106",
+      "matchup": "CAR @ MIN",
+      "vegas_favorite": "MIN",
+      "vegas_prob": 0.734,
+      "pick": "MIN",
+      "method": "auto",
+      "confidence": 0.73,
+      "reason": "Heavy Vegas favorite (73%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873105",
+      "matchup": "BUF @ NE",
+      "vegas_favorite": "BUF",
+      "vegas_prob": 0.798,
+      "pick": "BUF",
+      "method": "auto",
+      "confidence": 0.8,
+      "reason": "Heavy Vegas favorite (80%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873107",
+      "matchup": "HOU @ PIT",
+      "vegas_favorite": "HOU",
+      "vegas_prob": 0.553,
+      "pick": "HOU",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.519,
+      "reason": "Pittsburgh has the better record, home field, and extra rest (9 days vs 7), but Houston's recent form (three wins in four games) and strong defense keep this close, with several Houston starters questionable adding some uncertainty.",
+      "override_factor": null,
+      "claude_pick": "PIT",
+      "claude_prob": 0.56,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "PIT": {
+          "recent_games": [
+            "W 27-5 vs DEN",
+            "L 19-16 @ PHI",
+            "L 38-18 @ CIN",
+            "W 27-6 vs CLE"
+          ],
+          "days_rest": 9,
+          "injuries": [
+            "Brandin Echols (CB) - Questionable",
+            "DeShon Elliott (S) - Out",
+            "Jack Sawyer (LB) - Questionable"
+          ]
+        },
+        "HOU": {
+          "recent_games": [
+            "W 26-23 OT vs BAL",
+            "W 26-3 vs IND",
+            "L 27-24 @ CLE",
+            "W 44-22 @ LAC"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "David Montgomery (RB) - Questionable",
+            "Nikko Remigio (WR) - Questionable",
+            "Brevin Jordan (TE) - Questionable",
+            "Will Anderson Jr. (DE) - Questionable",
+            "Jake Hummel (LB) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873108",
+      "matchup": "DAL @ SEA",
+      "vegas_favorite": "SEA",
+      "vegas_prob": 0.714,
+      "pick": "SEA",
+      "method": "auto",
+      "confidence": 0.71,
+      "reason": "Heavy Vegas favorite (71%).",
+      "upset_call": false
+    }
+  ],
+  "skipped_already_started": []
+}
