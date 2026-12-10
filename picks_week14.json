@@ -1,0 +1,466 @@
+{
+  "week": 14,
+  "made_at": "2026-12-10T05:02:45.648672+00:00",
+  "model": "claude-sonnet-5-5",
+  "strategy": "blend",
+  "picks": [
+    {
+      "game_id": "401873109",
+      "matchup": "MIN @ NE",
+      "vegas_favorite": "MIN",
+      "vegas_prob": 0.668,
+      "pick": "MIN",
+      "method": "auto",
+      "confidence": 0.67,
+      "reason": "Heavy Vegas favorite (67%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873119",
+      "matchup": "KC @ CIN",
+      "vegas_favorite": "KC",
+      "vegas_prob": 0.567,
+      "pick": "KC",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.577,
+      "reason": "Kansas City has the better record, stronger recent form, and extra rest (9 days vs 7), and Cincinnati's home edge is offset by uncertainty over Joe Burrow and Tee Higgins, both questionable, plus a loss to Cleveland last week.",
+      "override_factor": null,
+      "claude_pick": "KC",
+      "claude_prob": 0.6,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "CIN": {
+          "recent_games": [
+            "L 27-10 @ CLE",
+            "W 19-9 vs NO",
+            "L 22-20 @ WSH",
+            "W 38-18 vs PIT"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Joe Burrow (QB) - Questionable",
+            "Tee Higgins (WR) - Questionable",
+            "Demetrius Knight Jr. (LB) - Questionable"
+          ]
+        },
+        "KC": {
+          "recent_games": [
+            "W 17-10 @ LAR",
+            "L 13-10 @ BUF",
+            "W 34-7 vs ARI",
+            "W 35-13 @ ATL"
+          ],
+          "days_rest": 9,
+          "injuries": [
+            "Jaylon Moore (OT) - Questionable",
+            "Joshua Ezeudu (G) - Questionable",
+            "Omarr Norman-Lott (DT) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873110",
+      "matchup": "ATL @ CLE",
+      "vegas_favorite": "CLE",
+      "vegas_prob": 0.614,
+      "pick": "CLE",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.64,
+      "reason": "Cleveland is 7-5 at home with close, competitive results, while Atlanta is 3-9 and has lost four straight by double digits, with both teams carrying only minor questionable injuries.",
+      "override_factor": null,
+      "claude_pick": "CLE",
+      "claude_prob": 0.7,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "CLE": {
+          "recent_games": [
+            "W 27-10 vs CIN",
+            "L 16-13 vs LV",
+            "W 27-24 vs HOU",
+            "L 23-22 OT @ NO"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Jerry Jeudy (WR) - Questionable",
+            "Malachi Corley (WR) - Questionable",
+            "Tytus Howard (OT) - Questionable",
+            "Mason Graham (DT) - Questionable",
+            "Quincy Williams (LB) - Questionable"
+          ]
+        },
+        "ATL": {
+          "recent_games": [
+            "L 20-12 vs DET",
+            "L 28-14 @ MIN",
+            "L 35-13 vs KC",
+            "L 34-17 vs CIN"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Beaux Collins (WR) - Questionable",
+            "Jahan Dotson (WR) - Questionable",
+            "Zachariah Branch (WR) - Questionable",
+            "DeMarcco Hellams (S) - Questionable",
+            "Gervon Dexter Sr. (DT) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873117",
+      "matchup": "TEN @ DET",
+      "vegas_favorite": "DET",
+      "vegas_prob": 0.811,
+      "pick": "DET",
+      "method": "auto",
+      "confidence": 0.81,
+      "reason": "Heavy Vegas favorite (81%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873111",
+      "matchup": "CHI @ MIA",
+      "vegas_favorite": "CHI",
+      "vegas_prob": 0.893,
+      "pick": "CHI",
+      "method": "auto",
+      "confidence": 0.89,
+      "reason": "Heavy Vegas favorite (89%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873112",
+      "matchup": "DEN @ NYJ",
+      "vegas_favorite": "DEN",
+      "vegas_prob": 0.581,
+      "pick": "DEN",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.611,
+      "reason": "Denver's 9-3 record and strong recent form outweigh the Jets' home field and extra rest, though the Jets have won two straight and Denver lost badly at Pittsburgh.",
+      "override_factor": null,
+      "claude_pick": "DEN",
+      "claude_prob": 0.68,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "NYJ": {
+          "recent_games": [
+            "W 23-12 @ MIA",
+            "W 27-24 @ LAC",
+            "L 31-12 vs BUF",
+            "L 35-12 @ KC"
+          ],
+          "days_rest": 14,
+          "injuries": [
+            "Blake Freeland (OL) - Questionable",
+            "Harrison Phillips (DT) - Questionable",
+            "Jamien Sherwood (LB) - Questionable",
+            "Malachi Moore (S) - Questionable"
+          ]
+        },
+        "DEN": {
+          "recent_games": [
+            "W 41-10 vs MIA",
+            "L 27-5 @ PIT",
+            "W 38-24 vs LV",
+            "W 26-21 @ CAR"
+          ],
+          "days_rest": 6,
+          "injuries": [
+            "Nick Gargiulo (G) - Out"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873114",
+      "matchup": "IND @ PHI",
+      "vegas_favorite": "PHI",
+      "vegas_prob": 0.562,
+      "pick": "PHI",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.579,
+      "reason": "Philadelphia has home field and the slightly better record, and its recent games have been close even in losses, while Indianapolis is 3-9 and has lost three of its last four; the Eagles' questionable defensive starters and Indianapolis's extra rest keep this from being more lopsided.",
+      "override_factor": null,
+      "claude_pick": "PHI",
+      "claude_prob": 0.62,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "PHI": {
+          "recent_games": [
+            "L 39-38 @ ARI",
+            "W 39-38 @ DAL",
+            "W 19-16 vs PIT",
+            "L 19-11 vs NYG"
+          ],
+          "days_rest": 6,
+          "injuries": [
+            "Quinyon Mitchell (CB) - Questionable",
+            "Riq Woolen (CB) - Questionable",
+            "Byron Young (DT) - Questionable",
+            "Jeremiah Trotter Jr. (LB) - Questionable",
+            "Jihaad Campbell (LB) - Questionable"
+          ]
+        },
+        "IND": {
+          "recent_games": [
+            "L 34-30 vs NYG",
+            "L 26-3 @ HOU",
+            "W 24-22 vs MIA",
+            "L 27-23 vs DAL"
+          ],
+          "days_rest": 14,
+          "injuries": [
+            "Seth McGowan (RB) - Questionable",
+            "Will Mallory (TE) - Questionable",
+            "Arden Key (DE) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873113",
+      "matchup": "HOU @ WSH",
+      "vegas_favorite": "HOU",
+      "vegas_prob": 0.586,
+      "pick": "HOU",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.566,
+      "reason": "Houston has a slightly better defense-driven profile (26-3 win over IND, tight losses), but Washington's home field and a modest recent form edge (3-1 in last 4 vs. Houston's 2-2) make this close to a coin flip, with Houston's OT/doubtful tackle injury slightly offsetting its edge.",
+      "override_factor": null,
+      "claude_pick": "HOU",
+      "claude_prob": 0.52,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "WSH": {
+          "recent_games": [
+            "L 27-20 @ TEN",
+            "W 27-17 @ ARI",
+            "W 22-20 vs CIN",
+            "W 24-21 @ NYG"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Luke McCaffrey (WR) - Questionable",
+            "Amik Robertson (CB) - Questionable",
+            "Frankie Luvu (LB) - Questionable",
+            "Jordan Magee (LB) - Questionable",
+            "Lucas Patrick (G) - Questionable"
+          ]
+        },
+        "HOU": {
+          "recent_games": [
+            "L 13-10 @ PIT",
+            "W 26-23 OT vs BAL",
+            "W 26-3 vs IND",
+            "L 27-24 @ CLE"
+          ],
+          "days_rest": 6,
+          "injuries": [
+            "Kayshon Boutte (WR) - Questionable",
+            "Nikko Remigio (WR) - Questionable",
+            "Tank Dell (WR) - Questionable",
+            "Aireontae Ersery (OT) - Doubtful",
+            "Danielle Hunter (DE) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873115",
+      "matchup": "NO @ CAR",
+      "vegas_favorite": "CAR",
+      "vegas_prob": 0.684,
+      "pick": "CAR",
+      "method": "auto",
+      "confidence": 0.68,
+      "reason": "Heavy Vegas favorite (68%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873116",
+      "matchup": "TB @ BAL",
+      "vegas_favorite": "BAL",
+      "vegas_prob": 0.558,
+      "pick": "BAL",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.559,
+      "reason": "Both teams are 4-8, so home field and Baltimore's extra rest (14 days vs 7) give them a slight edge, though BAL's four straight losses and TB's win in its last game keep it close.",
+      "override_factor": null,
+      "claude_pick": "BAL",
+      "claude_prob": 0.56,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "BAL": {
+          "recent_games": [
+            "L 26-23 OT @ HOU",
+            "L 35-33 @ CAR",
+            "L 23-20 vs LAC",
+            "L 33-10 vs JAX"
+          ],
+          "days_rest": 14,
+          "injuries": [
+            "Jaylinn Hawkins (S) - Questionable",
+            "Nnamdi Madubuike (DT) - Questionable",
+            "Trey Hendrickson (LB) - Questionable"
+          ]
+        },
+        "TB": {
+          "recent_games": [
+            "W 20-12 vs LAC",
+            "L 38-20 vs CAR",
+            "L 31-21 @ DET",
+            "L 27-24 @ CHI"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Chris Godwin Jr. (WR) - Questionable",
+            "Antoine Winfield Jr. (S) - Questionable",
+            "Calijah Kancey (DT) - Questionable",
+            "Cody Mauch (G) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873118",
+      "matchup": "LAC @ LV",
+      "vegas_favorite": "LV",
+      "vegas_prob": 0.59,
+      "pick": "LV",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.605,
+      "reason": "Las Vegas is at home with extra rest (13 days) against a 1-11 Chargers team that has lost 3 straight, although the Raiders' own form is poor and several key players (Crosby, Bowers) are questionable.",
+      "override_factor": null,
+      "claude_pick": "LV",
+      "claude_prob": 0.64,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "LV": {
+          "recent_games": [
+            "W 16-13 @ CLE",
+            "L 38-24 @ DEN",
+            "L 21-13 vs SEA",
+            "L 38-17 @ SF"
+          ],
+          "days_rest": 13,
+          "injuries": [
+            "Brock Bowers (TE) - Questionable",
+            "Darrell Luter Jr. (CB) - Questionable",
+            "Jermod McCoy (CB) - Questionable",
+            "Maxx Crosby (DE) - Questionable"
+          ]
+        },
+        "LAC": {
+          "recent_games": [
+            "L 20-12 @ TB",
+            "L 35-10 vs NE",
+            "L 27-24 vs NYJ",
+            "W 23-20 @ BAL"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Derius Davis (WR) - Questionable",
+            "Theo Wease Jr. (WR) - Questionable",
+            "Tre' Harris (WR) - Questionable",
+            "Travis Burke (OT) - Questionable",
+            "Daiyan Henley (LB) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873120",
+      "matchup": "LAR @ SF",
+      "vegas_favorite": "SF",
+      "vegas_prob": 0.701,
+      "pick": "SF",
+      "method": "auto",
+      "confidence": 0.7,
+      "reason": "Heavy Vegas favorite (70%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873121",
+      "matchup": "NYG @ SEA",
+      "vegas_favorite": "SEA",
+      "vegas_prob": 0.753,
+      "pick": "SEA",
+      "method": "auto",
+      "confidence": 0.75,
+      "reason": "Heavy Vegas favorite (75%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873122",
+      "matchup": "BUF @ GB",
+      "vegas_favorite": "BUF",
+      "vegas_prob": 0.565,
+      "pick": "BUF",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.564,
+      "reason": "Buffalo's 10-2 record and stronger recent results outweigh Green Bay's home field advantage, though Parsons' questionable status and Buffalo's loss at New England keep this close.",
+      "override_factor": null,
+      "claude_pick": "BUF",
+      "claude_prob": 0.56,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "GB": {
+          "recent_games": [
+            "W 33-20 @ NO",
+            "L 26-13 @ LAR",
+            "L 30-10 vs MIN",
+            "W 45-27 @ NE"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Skyy Moore (WR) - Questionable",
+            "Lukas Van Ness (DE) - Questionable",
+            "Micah Parsons (DE) - Questionable"
+          ]
+        },
+        "BUF": {
+          "recent_games": [
+            "L 26-24 @ NE",
+            "W 13-10 vs KC",
+            "W 26-9 vs MIA",
+            "W 31-12 @ NYJ"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Dorian Strong (CB) - Out",
+            "Greg Rousseau (LB) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873123",
+      "matchup": "PIT @ JAX",
+      "vegas_favorite": "JAX",
+      "vegas_prob": 0.721,
+      "pick": "JAX",
+      "method": "auto",
+      "confidence": 0.72,
+      "reason": "Heavy Vegas favorite (72%).",
+      "upset_call": false
+    }
+  ],
+  "skipped_already_started": []
+}
