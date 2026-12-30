@@ -1,0 +1,476 @@
+{
+  "week": 17,
+  "made_at": "2026-12-30T20:46:49.930620+00:00",
+  "model": "claude-sonnet-5-5",
+  "strategy": "blend",
+  "picks": [
+    {
+      "game_id": "401873156",
+      "matchup": "BAL @ CIN",
+      "vegas_favorite": "CIN",
+      "vegas_prob": 0.808,
+      "pick": "CIN",
+      "method": "auto",
+      "confidence": 0.81,
+      "reason": "Heavy Vegas favorite (81%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873160",
+      "matchup": "WSH @ JAX",
+      "vegas_favorite": "JAX",
+      "vegas_prob": 0.724,
+      "pick": "JAX",
+      "method": "auto",
+      "confidence": 0.72,
+      "reason": "Heavy Vegas favorite (72%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873158",
+      "matchup": "KC @ LAC",
+      "vegas_favorite": "KC",
+      "vegas_prob": 0.771,
+      "pick": "KC",
+      "method": "auto",
+      "confidence": 0.77,
+      "reason": "Heavy Vegas favorite (77%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873164",
+      "matchup": "NO @ ATL",
+      "vegas_favorite": "NO",
+      "vegas_prob": 0.565,
+      "pick": "NO",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.551,
+      "reason": "New Orleans has better records and recent form (two straight wins, including 41-16 over ARI) while Atlanta has lost three of four, but the Saints are without QB Tyler Shough, and Atlanta's home field plus questionable status of Bijan Robinson and Drake London keeps this near a coin flip.",
+      "override_factor": null,
+      "claude_pick": "NO",
+      "claude_prob": 0.52,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "ATL": {
+          "recent_games": [
+            "L 26-9 vs TB",
+            "W 22-21 @ WSH",
+            "L 27-13 @ CLE",
+            "L 20-12 vs DET"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Bijan Robinson (RB) - Questionable",
+            "Drake London (WR) - Questionable",
+            "C.J. Henderson (CB) - Questionable"
+          ]
+        },
+        "NO": {
+          "recent_games": [
+            "W 41-16 vs ARI",
+            "W 32-20 @ TB",
+            "L 52-35 @ CAR",
+            "L 33-20 vs GB"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Tyler Shough (QB) - Out",
+            "Barion Brown (WR) - Doubtful",
+            "Anfernee Jennings (LB) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873162",
+      "matchup": "IND @ CLE",
+      "vegas_favorite": "CLE",
+      "vegas_prob": 0.698,
+      "pick": "CLE",
+      "method": "auto",
+      "confidence": 0.7,
+      "reason": "Heavy Vegas favorite (70%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873165",
+      "matchup": "NYG @ DAL",
+      "vegas_favorite": "DAL",
+      "vegas_prob": 0.591,
+      "pick": "DAL",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.555,
+      "reason": "NYG has the much better record (8-6-1 vs 5-10) and DAL has lost four straight with injuries to its receivers and secondary, but NYG's recent form is shaky, they play on short rest, and DAL has home field, so the edge is small.",
+      "override_factor": null,
+      "claude_pick": "NYG",
+      "claude_prob": 0.53,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "DAL": {
+          "recent_games": [
+            "L 30-24 vs JAX",
+            "L 30-23 @ LAR",
+            "L 36-10 @ SEA",
+            "L 39-38 vs PHI"
+          ],
+          "days_rest": 6,
+          "injuries": [
+            "CeeDee Lamb (WR) - Questionable",
+            "Jonathan Mingo (WR) - Out",
+            "Luke Schoonmaker (TE) - Out",
+            "Shavon Revel Jr. (CB) - Out",
+            "Otito Ogbonnia (DT) - Questionable"
+          ]
+        },
+        "NYG": {
+          "recent_games": [
+            "L 17-10 @ DET",
+            "W 21-13 vs CLE",
+            "L 38-10 @ SEA",
+            "L 33-23 vs SF"
+          ],
+          "days_rest": 5,
+          "injuries": [
+            "J.J. McCarthy (QB) - Out",
+            "Darnell Mooney (WR) - Questionable",
+            "Paulson Adebo (CB) - Questionable",
+            "Jon Runyan (G) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873166",
+      "matchup": "PIT @ TEN",
+      "vegas_favorite": "PIT",
+      "vegas_prob": 0.557,
+      "pick": "PIT",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.57,
+      "reason": "Pittsburgh's 8-6-1 record is far better than Tennessee's 3-12, which outweighs Pittsburgh's recent offensive slump, its QB and CB injuries, and Tennessee's home field.",
+      "override_factor": null,
+      "claude_pick": "PIT",
+      "claude_prob": 0.6,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "TEN": {
+          "recent_games": [
+            "L 16-10 @ LV",
+            "W 20-14 vs IND",
+            "L 31-24 @ DET",
+            "W 27-20 vs WSH"
+          ],
+          "days_rest": 6,
+          "injuries": [
+            "Carnell Tate (WR) - Questionable",
+            "John Franklin-Myers (DE) - Questionable",
+            "Truman Jones (DE) - Questionable"
+          ]
+        },
+        "PIT": {
+          "recent_games": [
+            "L 16-6 vs CAR",
+            "T 13-13 OT vs BAL",
+            "L 27-9 @ JAX",
+            "W 13-10 vs HOU"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Mason Rudolph (QB) - Out",
+            "Pat Freiermuth (TE) - Questionable",
+            "Donte Kent (CB) - Out",
+            "Jamel Dean (CB) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873161",
+      "matchup": "BUF @ MIA",
+      "vegas_favorite": "BUF",
+      "vegas_prob": 0.897,
+      "pick": "BUF",
+      "method": "auto",
+      "confidence": 0.9,
+      "reason": "Heavy Vegas favorite (90%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873163",
+      "matchup": "MIN @ NYJ",
+      "vegas_favorite": "MIN",
+      "vegas_prob": 0.642,
+      "pick": "MIN",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.605,
+      "reason": "Minnesota has the better record (10-5 vs 6-9), but it has lost two straight and carries several defensive injuries, while the Jets are home and have won three of their last four, including blowouts of NE and ARI, so this is close to a toss-up.",
+      "override_factor": null,
+      "claude_pick": "MIN",
+      "claude_prob": 0.52,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "NYJ": {
+          "recent_games": [
+            "W 34-0 vs NE",
+            "W 35-14 @ ARI",
+            "L 24-22 vs DEN",
+            "W 23-12 @ MIA"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Geno Smith (QB) - Questionable",
+            "Tyler Baron (DE) - Out",
+            "Anez Cooper (G) - Questionable",
+            "Dylan Parham (G) - Questionable"
+          ]
+        },
+        "MIN": {
+          "recent_games": [
+            "L 17-10 vs WSH",
+            "L 27-24 vs DET",
+            "W 10-9 @ NE",
+            "W 30-17 vs CAR"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Ryan Van Demark (OT) - Questionable",
+            "Zemaiah Vaughn (CB) - Questionable",
+            "Caleb Banks (DT) - Questionable",
+            "Jalen Redmond (DT) - Questionable",
+            "Kyle Van Noy (LB) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873159",
+      "matchup": "LAR @ TB",
+      "vegas_favorite": "LAR",
+      "vegas_prob": 0.635,
+      "pick": "LAR",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.589,
+      "reason": "Tampa Bay has home field and the better recent form (3 wins in its last 4, including a 26-9 win at Atlanta), while the Rams have lost 3 of 4 and carry several injury concerns; the Rams' better record keeps this near a coin flip.",
+      "override_factor": null,
+      "claude_pick": "TB",
+      "claude_prob": 0.52,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "TB": {
+          "recent_games": [
+            "W 26-9 @ ATL",
+            "L 32-20 vs NO",
+            "W 33-32 @ BAL",
+            "W 20-12 vs LAC"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Bucky Irving (RB) - Out",
+            "Jacob Parrish (CB) - Questionable"
+          ]
+        },
+        "LAR": {
+          "recent_games": [
+            "L 20-13 @ SEA",
+            "W 30-23 vs DAL",
+            "L 27-12 @ SF",
+            "L 17-10 vs KC"
+          ],
+          "days_rest": 8,
+          "injuries": [
+            "Colby Parkinson (TE) - Questionable",
+            "David Quessenberry (OT) - Questionable",
+            "Emmanuel Forbes Jr. (CB) - Questionable",
+            "Omar Speights (LB) - Doubtful"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873167",
+      "matchup": "SEA @ CAR",
+      "vegas_favorite": "SEA",
+      "vegas_prob": 0.622,
+      "pick": "SEA",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.615,
+      "reason": "Seattle has a better record, has won four straight with a strong point differential, and has fewer injuries on the line, which outweighs Carolina's home-field edge and recent scoring surge.",
+      "override_factor": null,
+      "claude_pick": "SEA",
+      "claude_prob": 0.6,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "CAR": {
+          "recent_games": [
+            "W 16-6 @ PIT",
+            "W 45-20 vs CIN",
+            "W 52-35 vs NO",
+            "L 30-17 @ MIN"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Darren Waller (TE) - Questionable",
+            "Ikem Ekwonu (OT) - Questionable",
+            "Damien Lewis (G) - Doubtful",
+            "Patrick Jones II (LB) - Questionable"
+          ]
+        },
+        "SEA": {
+          "recent_games": [
+            "W 20-13 vs LAR",
+            "W 25-17 @ PHI",
+            "W 38-10 vs NYG",
+            "W 36-10 vs DAL"
+          ],
+          "days_rest": 8,
+          "injuries": [
+            "Irv Charles (WR) - Questionable",
+            "Zach Charbonnet (RB) - Questionable",
+            "Josh Jobe (CB) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873168",
+      "matchup": "LV @ ARI",
+      "vegas_favorite": "LV",
+      "vegas_prob": 0.698,
+      "pick": "LV",
+      "method": "auto",
+      "confidence": 0.7,
+      "reason": "Heavy Vegas favorite (70%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873169",
+      "matchup": "DET @ CHI",
+      "vegas_favorite": "CHI",
+      "vegas_prob": 0.668,
+      "pick": "CHI",
+      "method": "auto",
+      "confidence": 0.67,
+      "reason": "Heavy Vegas favorite (67%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873170",
+      "matchup": "PHI @ SF",
+      "vegas_favorite": "SF",
+      "vegas_prob": 0.909,
+      "pick": "SF",
+      "method": "auto",
+      "confidence": 0.91,
+      "reason": "Heavy Vegas favorite (91%).",
+      "upset_call": false
+    },
+    {
+      "game_id": "401873157",
+      "matchup": "DEN @ NE",
+      "vegas_favorite": "DEN",
+      "vegas_prob": 0.573,
+      "pick": "DEN",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.617,
+      "reason": "Denver has the better record (11-4 vs 8-7) and more rest, and New England is without starting QB Drake Maye after a 34-0 loss to the Jets, which outweighs home field.",
+      "override_factor": null,
+      "claude_pick": "DEN",
+      "claude_prob": 0.72,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "NE": {
+          "recent_games": [
+            "L 34-0 @ NYJ",
+            "W 23-20 @ KC",
+            "L 10-9 vs MIN",
+            "W 26-24 vs BUF"
+          ],
+          "days_rest": 7,
+          "injuries": [
+            "Drake Maye (QB) - Out",
+            "Rhamondre Stevenson (RB) - Questionable",
+            "Christian Elliss (LB) - Questionable",
+            "Cory Durden (DT) - Questionable"
+          ]
+        },
+        "DEN": {
+          "recent_games": [
+            "L 24-20 vs BUF",
+            "W 31-30 @ LV",
+            "W 24-22 @ NYJ",
+            "W 41-10 vs MIA"
+          ],
+          "days_rest": 9,
+          "injuries": [
+            "Riley Moss (CB) - Questionable",
+            "Alex Singleton (LB) - Out",
+            "Jonathon Cooper (LB) - Questionable"
+          ]
+        }
+      }
+    },
+    {
+      "game_id": "401873171",
+      "matchup": "HOU @ GB",
+      "vegas_favorite": "GB",
+      "vegas_prob": 0.611,
+      "pick": "GB",
+      "method": "ai",
+      "strategy": "blend",
+      "confidence": 0.617,
+      "reason": "Green Bay has home field, a better record (8-7 vs 6-9), and a stronger offense in recent games, while Houston has lost three of its last four with low-scoring offensive output and several injuries.",
+      "override_factor": null,
+      "claude_pick": "GB",
+      "claude_prob": 0.63,
+      "upset_call": false,
+      "guardrail_note": null,
+      "context_used": {
+        "GB": {
+          "recent_games": [
+            "L 21-19 @ CHI",
+            "W 28-7 vs MIA",
+            "L 40-37 vs BUF",
+            "W 33-20 @ NO"
+          ],
+          "days_rest": 10,
+          "injuries": [
+            "Brandon Cisse (CB) - Questionable",
+            "Kamal Hadden (CB) - Questionable",
+            "Kevin Zeitler (G) - Questionable"
+          ]
+        },
+        "HOU": {
+          "recent_games": [
+            "W 17-13 @ PHI",
+            "L 16-10 vs JAX",
+            "L 22-19 OT @ WSH",
+            "L 13-10 @ PIT"
+          ],
+          "days_rest": 11,
+          "injuries": [
+            "Tank Dell (WR) - Questionable",
+            "Marlin Klein (TE) - Questionable",
+            "Ed Ingram (G) - Questionable",
+            "Henry To'oTo'o (LB) - Questionable",
+            "Tommy Togiai (DT) - Out"
+          ]
+        }
+      }
+    }
+  ],
+  "skipped_already_started": []
+}
